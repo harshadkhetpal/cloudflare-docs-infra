@@ -1,0 +1,7 @@
+Harshad Khetpal <harshad.khetpal@icloud.com>
+Location: India
+
+Original Repository: https://github.com/cloudflare/cloudflare-docs
+Original Authors: Cloudflare Team and Contributors
+
+This repository has been modified and customized by Harshad Khetpal, India.
